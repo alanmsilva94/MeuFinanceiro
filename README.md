@@ -4,6 +4,8 @@
 
 O MeuFinanceiro reúne contas, receitas, despesas, cartões e investimentos em uma interface simples. Funciona sem internet; fontes e ícones estão incluídos no projeto.
 
+### Como foi construído — Desenvolvido com assistência de IA generativa. Eu defini as funcionalidades — contas, cartões, investimentos e painel — revisei o código e testei as funcionalidades, incluindo os testes em testes.html.
+
 ## Começar
 
 1. Baixe ou clone este repositório e extraia a pasta do projeto em um local fixo.
